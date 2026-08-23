@@ -6,6 +6,8 @@
 
 A **production-grade malicious URL detection system** that combines advanced machine learning with real-time threat intelligence APIs. Built with a 6-layer security pipeline inspired by industry solutions like VirusTotal and Google Safe Browsing.
 
+Deployed link - https://siteshield---url-risk-analyzer.streamlit.app/
+
 ![System Overview](<img width="372" height="850" alt="image" src="https://github.com/user-attachments/assets/6b657a9c-d615-4cd1-b877-935f6dde0bc6" />)
 
 
