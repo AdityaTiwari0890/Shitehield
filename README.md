@@ -9,7 +9,7 @@ A **production-grade malicious URL detection system** that combines advanced mac
 ![System Overview](<img width="372" height="850" alt="image" src="https://github.com/user-attachments/assets/6b657a9c-d615-4cd1-b877-935f6dde0bc6" />)
 
 
-## 🚀 Quick Start
+# 🚀 Quick Start
 
 ```bash
 # Clone the repository
@@ -19,11 +19,25 @@ cd malicious-url-detector
 # Install dependencies
 pip install -r requirements.txt
 
-# Run the application
-streamlit run src/app.py
+# Run the Streamlit application locally
+streamlit run src/streamlit_app.py
 ```
 
 Visit `http://localhost:8501` to access the web interface.
+
+### Run with Docker
+
+```bash
+# Build image locally
+docker build -t site-shield:latest .
+
+# Run container (exposes 8501)
+docker run -p 8501:8501 --env-file .env --rm site-shield:latest
+```
+
+### CI / GitHub Actions
+
+The repository includes a workflow that builds and publishes a Docker image to GitHub Container Registry on pushes to `main`/`master`. Ensure you have configured repository secrets if you change the target registry.
 
 ## 📋 Table of Contents
 

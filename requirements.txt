@@ -1,0 +1,9 @@
+streamlit>=1.20
+pandas
+numpy
+scikit-learn
+joblib
+python-dotenv
+requests
+matplotlib
+seaborn
